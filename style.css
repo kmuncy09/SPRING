@@ -21,12 +21,6 @@ button {
 .otherQuestion {
     display: none;
 }
-.activities {
-    display: none;
-}
-.profile {
-    display: none;
-}
 .carousel-track-container {
     position: relative;
     overflow:hidden;

@@ -1,5 +1,7 @@
+const showForm = document.querySelector(".continue");
 const formLogIn = document.querySelector(".logIn");
 const formCreateAccount = document.querySelector(".createAnAccount");
+const backToLogin = document.querySelector(".backToLogin");
 let savedData = {};
 formLogIn.addEventListener('submit', function(event){
     event.preventDefault();
@@ -32,6 +34,14 @@ function getSavedUser () {
     if (rawData3) {
         const parsedData = JSON.parse(rawData3);
     }
+}
+showForm.addEventListener("click", function(){
+    formCreateAccount.style.display="block";
+    formLogIn.style.display="none";
+});
+backToLogin.addEventListener("click"), function(){
+    formCreateAccount.style.display="none";
+    formLogIn.style.display="block";
 }
 getSavedUser();
 let previousButton = document.querySelector(".previous");
