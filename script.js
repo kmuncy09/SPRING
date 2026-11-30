@@ -6,7 +6,7 @@ let savedData = {};
 formLogIn.addEventListener('submit', function(event){
     event.preventDefault();
     const formData = new FormData(formLogIn);
-    savedData = Object.fromEntries(formData.entries()); 
+    savedData = Object.fromEntries(formData.entries());
 });
 formCreateAccount.addEventListener('submit', function(event){
     event.preventDefault();
@@ -39,10 +39,10 @@ showForm.addEventListener("click", function(){
     formCreateAccount.style.display="block";
     formLogIn.style.display="none";
 });
-backToLogin.addEventListener("click"), function(){
+backToLogin.addEventListener("click", function(){
     formCreateAccount.style.display="none";
     formLogIn.style.display="block";
-}
+});
 getSavedUser();
 let previousButton = document.querySelector(".previous");
 let nextButton = document.querySelector(".next");

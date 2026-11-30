@@ -14,10 +14,10 @@
             <p>Sign into your account</p>
             <div class="logInBox">
                 <label for="username">Username:</label><br>
-                <input type="text" name="username"><br>
+                <input type="text" name="username" required><br>
                 <label for="password">Password:</label><br>
-                <input type="text" name="password">
-                <button class="submit">Log In</button>
+                <input type="text" name="password" required>
+                <button class="submit"><a href="profile.html">Log In</a></button>
                 <button class="continue">Create an Account</button>
             </div>
         </form>
@@ -29,8 +29,10 @@
                         <div class="carousel-slide">
                             <label for="username">Username:</label><br>
                             <input type="text" name="username">
+                            <br>
                             <label for="password">Password:</label><br>
                             <input type="text" name="password">
+                            <br>
                             <label for="passwordConfirm">Confirm Password:</label><br>
                             <input type="text" name="passwordConfirm">
                         </div>
@@ -59,9 +61,9 @@
                             <label for="always">Always</label><br>
                             <input type="radio" name="often" value="Often">
                             <label for="often">Often</label><br>
-                            <input type="sometimes" name="sometimes" value="Sometimes">
+                            <input type="radio" name="sometimes" value="Sometimes">
                             <label for="sometimes">Sometimes</label><br>
-                            <input type="rarely" name="rarely" value="Rarely">
+                            <input type="radio" name="rarely" value="Rarely">
                             <label for="rarely">Rarely</label><br>
                             <input type="radio" name="never" value="Never">
                             <label for="never">Never</label><br>
