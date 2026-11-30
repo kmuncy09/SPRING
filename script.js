@@ -1,48 +1,39 @@
-let logInButton = document.querySelector(".logIn");
-let createAccountButton = document.querySelector(".createAccount");
-let logIn = document.querySelector(".logIn");
-let createAccount = document.querySelector(".createAnAccount");
-let backLoginButton = document.querySelector(".backToLogin");
-let otherButton = document.querySelectorAll(".other");
-let otherQuestion = document.querySelector(".otherQuestion");
-let button = document.querySelectorAll("button");
-let createProfile = document.querySelector(".createProfile")
-let activities = document.querySelector(".activities");
-let profile = document.querySelector(".profile");
-let jobInput = document.querySelector(".job");
-let problemInput = document.querySelector(".problem");
-let focusInput = document.querySelector(".focus");
-let usernameInput = document.querySelector(".username");
-
-createAccountButton.addEventListener("click", function(){
-    logIn.style.display="none";
-    createAccount.style.display="block";
+const formLogIn = document.querySelector(".logIn");
+const formCreateAccount = document.querySelector(".createAnAccount");
+let savedData = {};
+formLogIn.addEventListener('submit', function(event){
+    event.preventDefault();
+    const formData = new FormData(formLogIn);
+    savedData = Object.fromEntries(formData.entries()); 
 });
-backLoginButton.addEventListener("click", function(){
-    logIn.style.display="block";
-    createAccount.style.display="none";
+formCreateAccount.addEventListener('submit', function(event){
+    event.preventDefault();
+    const formData = new FormData(formCreateAccount);
+    savedData = Object.fromEntries(formData.entries());
+    localStorage.setItem('username', JSON.stringify(dataObject));
+    localStorage.setItem('job', JSON.stringify(dataObject));
+    localStorage.setItem('focus', JSON.stringify(dataObject));
+    localStorage.setItem('problem', JSON.stringify(dataObject));
 });
-otherButton.forEach(el =>
-el.addEventListener("click", function(){
-    otherQuestion.style.display="block";
-}));
-button.forEach(b =>
-b.addEventListener("click", function(){
-    b.style.backgroundColor = "green";
-    b.style.color = "white";
-}));
-logInButton.addEventListener("click", function (){
-    logIn.style.display="none";
-});
-createProfile.addEventListener("click", function(){
-    let job = jobInput.value;
-    let problem = problemInput.value;
-    let focus = focusInput.value;
-    let username = usernameInput.value;
-    activities.style.display="block";
-    profile.style.display="block";
-});
-
+function getSavedUser () {
+    const rawData = localStorage.getItem('username');
+    if (rawData) {
+        const parsedData = JSON.parse(rawData);
+    }
+    const rawData1 = localStorage.getItem('job');
+    if (rawData1) {
+        const parsedData = JSON.parse(rawData1);
+    }
+    const rawData2 = localStorage.getItem('focus');
+    if (rawData2) {
+        const parsedData = JSON.parse(rawData2);
+    }
+    const rawData3 = localStorage.getItem('problem');
+    if (rawData3) {
+        const parsedData = JSON.parse(rawData3);
+    }
+}
+getSavedUser();
 let previousButton = document.querySelector(".previous");
 let nextButton = document.querySelector(".next");
 const track = document.querySelector(".carousel-track");
