@@ -1,0 +1,11 @@
+require('dotenv').config();
+const express=require('express');
+const path=require('path');
+const routes=require('./routes');
+const app=express();
+app.use(express.json({limit:'2mb'}));
+app.use('/api',routes);
+app.use(express.static(path.join(__dirname,'..','frontend')));
+app.get('*',(req,res)=>res.sendFile(path.join(__dirname,'..','frontend','index.html')));
+const port=Number(process.env.PORT||3000);
+app.listen(port,()=>console.log(`SPRING server running on http://localhost:${port}`));
