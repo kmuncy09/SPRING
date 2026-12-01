@@ -2,7 +2,7 @@ const showForm = document.querySelector(".continue");
 const formLogIn = document.querySelector(".logIn");
 const formCreateAccount = document.querySelector(".createAnAccount");
 const backToLogin = document.querySelector(".backToLogin");
-const message = document.querySelector("message");
+const message = document.querySelector(".message");
 let savedData = {};
 formLogIn.addEventListener('submit', function(event){
     event.preventDefault();
