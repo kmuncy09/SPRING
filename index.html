@@ -6,37 +6,41 @@
         <p>Green Habits, Greener Earth</p>
         <button>menu</button>
         <link href="style.css" rel="stylesheet" type="text/css">
-        <script defer src="script.js"></script>
+        <script type="module" src="script.js"></script>
     </head>
     <body>
         <form class="logIn">
             <h2>Log in to SPRING</h2>
             <p>Sign into your account</p>
             <div class="logInBox">
-                <label for="username">Username:</label><br>
-                <input type="text" name="username"><br>
+                <label for="email">Email:</label><br>
+                <input type="text" name="email"><br>
                 <label for="password">Password:</label><br>
                 <input type="password" name="password">
+                <p class="message"></p>
                 <button class="submit">Log In</button>
                 <button class="continue">Create an Account</button>
             </div>
         </form>
-        <script type="module" src="script.js"></script>
         <form class="createAnAccount">
             <div class="carousel">
                 <button class="previous">Previous</button>
                 <div class="carousel-track-container">
                     <div class="carousel-track">
                         <div class="carousel-slide">
-                            <label for="username">Username:</label><br>
-                            <input type="text" name="username">
+                            <label for="email">Email:</label><br>
+                            <input type="text" name="email">
                             <br>
                             <label for="password">Password:</label><br>
                             <input type="password" name="password">
                             <br>
-                            <p name="message" class="message"></p>
                             <label for="passwordConfirm">Confirm Password:</label><br>
-                            <input type="text" name="passwordConfirm">
+                            <input type="password" name="passwordConfirm">
+                            <p class="message"></p>
+                        </div>
+                        <div class="caurosel-slide">
+                            <label for="username">Username:</label><br>
+                            <input type="text" name="username">
                         </div>
                         <div class="carousel-slide">
                             <p>How old are you?</p>
@@ -268,7 +272,7 @@
                 </div>
                 <button class="next">Next</button>
             </div>
-            <button class="submit"><a href="profile.html">Create my personal space</a></button>
+            <button type="submit" class="submit">Create my personal space</button>
             <button class="backToLogin">Back to login</button>
         </form>
     </body>
